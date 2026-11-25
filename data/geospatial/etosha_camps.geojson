@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "name": "etosha_camps",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Okaukuejo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5547.0,
+          3126.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Halali"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7372.0,
+          2644.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Namutoni"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9070.0,
+          1808.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Olifantsrus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1712.0,
+          2340.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Onkoshi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8310.0,
+          1292.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Dolomite"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          596.0,
+          2475.0
+        ]
+      }
+    }
+  ]
+}
