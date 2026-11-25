@@ -85,3 +85,19 @@ Individual contributions will be documented with team approval.
 
 Sensitive wildlife-location data and third-party materials
 are subject to review before public release.
+
+## Original Research Workbook
+
+[IMMC Data.xlsx](data/raw/IMMC%20Data.xlsx)
+
+The original competition workbook preserves collected data,
+intermediate calculations, wildlife scoring, risk indicators,
+coverage analysis, protection and priority scores, and
+sensitivity analysis.
+
+The workbook supplements the Python implementation and
+provides additional documentation of the original
+mathematical modeling workflow.
+
+Full end-to-end numerical reproducibility has not yet
+been established.
